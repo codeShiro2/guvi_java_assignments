@@ -56,7 +56,7 @@ class ProductClass implements Taxable {
 }
 
 // Main Class
-public class GuviAssignmentAdvancedJava {
+public class GuviAssignmentOOPSProgramming {
 
     public static void main(String[] args) {
 
